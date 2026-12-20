@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000019 /* main.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000001 /* main.swift */;
+		};
+		00000000000000000000001A /* AppDelegate.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000002 /* AppDelegate.swift */;
+		};
+		00000000000000000000001B /* CameraCapture.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000003 /* CameraCapture.swift */;
+		};
+		00000000000000000000001C /* CameraState.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000004 /* CameraState.swift */;
+		};
+		00000000000000000000001D /* CameraWindow.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000005 /* CameraWindow.swift */;
+		};
+		00000000000000000000001E /* Preferences.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000006 /* Preferences.swift */;
+		};
+		000000000000000000000020 /* Assets.xcassets in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000A /* Assets.xcassets */;
+		};
+		000000000000000000000023 /* CameraState.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000004 /* CameraState.swift */;
+		};
+		000000000000000000000024 /* Preferences.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000006 /* Preferences.swift */;
+		};
+		000000000000000000000025 /* CameraStateTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000007 /* CameraStateTests.swift */;
+		};
+		000000000000000000000026 /* PreferencesTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000008 /* PreferencesTests.swift */;
+		};
+		000000000000000000000027 /* WindowGeometryTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000009 /* WindowGeometryTests.swift */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* main.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = main.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 /* AppDelegate.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppDelegate.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* CameraCapture.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CameraCapture.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* CameraState.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CameraState.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* CameraWindow.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CameraWindow.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 /* Preferences.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Preferences.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* CameraStateTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CameraStateTests.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 /* PreferencesTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PreferencesTests.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* WindowGeometryTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = WindowGeometryTests.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* myslf.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = myslf.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000C /* myslfTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = myslfTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000D /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* myslf.entitlements */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = myslf.entitlements;
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00000000000000000000000F /* myslf */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* main.swift */,
+				000000000000000000000002 /* AppDelegate.swift */,
+				000000000000000000000003 /* CameraCapture.swift */,
+				000000000000000000000004 /* CameraState.swift */,
+				000000000000000000000005 /* CameraWindow.swift */,
+				000000000000000000000006 /* Preferences.swift */,
+				00000000000000000000000A /* Assets.xcassets */,
+				00000000000000000000000D /* Info.plist */,
+				00000000000000000000000E /* myslf.entitlements */,
+			);
+			sourceTree = "<group>";
+			path = myslf;
+		};
+		000000000000000000000010 /* myslfTests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* CameraStateTests.swift */,
+				000000000000000000000008 /* PreferencesTests.swift */,
+				000000000000000000000009 /* WindowGeometryTests.swift */,
+			);
+			sourceTree = "<group>";
+			path = myslfTests;
+		};
+		000000000000000000000011 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* myslf.app */,
+				00000000000000000000000C /* myslfTests.xctest */,
+			);
+			sourceTree = "<group>";
+			name = Products;
+		};
+		000000000000000000000012 /* Main Group */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* myslf */,
+				000000000000000000000010 /* myslfTests */,
+				000000000000000000000011 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000022 /* myslf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000015 /* Build configuration list for myslf */;
+			buildPhases = (
+				00000000000000000000001F /* Sources */,
+				000000000000000000000021 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = myslf;
+			productName = myslf;
+			productReference = 00000000000000000000000B /* myslf.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000029 /* myslfTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000018 /* Build configuration list for myslfTests */;
+			buildPhases = (
+				000000000000000000000028 /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = myslfTests;
+			productName = myslfTests;
+			productReference = 00000000000000000000000C /* myslfTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00000000000000000000002D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2630;
+			};
+			buildConfigurationList = 00000000000000000000002C /* Build configuration list for PBXProject "myslf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000012;
+			productRefGroup = 000000000000000000000011 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000022 /* myslf */,
+				000000000000000000000029 /* myslfTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000021 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000001F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000019 /* main.swift in Sources */,
+				00000000000000000000001A /* AppDelegate.swift in Sources */,
+				00000000000000000000001B /* CameraCapture.swift in Sources */,
+				00000000000000000000001C /* CameraState.swift in Sources */,
+				00000000000000000000001D /* CameraWindow.swift in Sources */,
+				00000000000000000000001E /* Preferences.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000028 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000023 /* CameraState.swift in Sources */,
+				000000000000000000000024 /* Preferences.swift in Sources */,
+				000000000000000000000025 /* CameraStateTests.swift in Sources */,
+				000000000000000000000026 /* PreferencesTests.swift in Sources */,
+				000000000000000000000027 /* WindowGeometryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = myslf/myslf.entitlements;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = myslf/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikaelkalesaran.myslf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		000000000000000000000014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = myslf/myslf.entitlements;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = myslf/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikaelkalesaran.myslf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		000000000000000000000016 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikaelkalesaran.myslf.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		000000000000000000000017 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikaelkalesaran.myslf.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00000000000000000000002A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Manual;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00000000000000000000002B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Manual;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000015 /* Build configuration list for myslf */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000013 /* Debug */,
+				000000000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000018 /* Build configuration list for myslfTests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000016 /* Debug */,
+				000000000000000000000017 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000002C /* Build configuration list for PBXProject "myslf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002A /* Debug */,
+				00000000000000000000002B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00000000000000000000002D /* Project object */;
+}
