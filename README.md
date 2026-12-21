@@ -17,4 +17,11 @@ Keep an eye on your camera while you work. Show or hide the preview from the men
 **macOS 14 or later · Apple Silicon**\
 Built with Swift, AppKit, and AVFoundation.
 
+Build from source with Homebrew. See the [Xcode requirements](https://github.com/biasedfilms/homebrew-tap#myslf).
+
+```sh
+brew install biasedfilms/tap/myslf-source
+myslf-source
+```
+
 [Mikael Kalesaran](https://github.com/biasedfilms)
