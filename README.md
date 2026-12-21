@@ -1,5 +1,20 @@
-# myslf
+<p align="center">
+  <img src="myslf/Assets.xcassets/AppIcon.appiconset/Lens-256.png" width="96" height="96" alt="myslf app icon">
+</p>
 
-A floating webcam preview for macOS. Resize the window freely and control the camera from the menu bar.
+<h1 align="center">myslf</h1>
 
-Mikael Kalesaran
+<p align="center">A floating live webcam preview for macOS.</p>
+
+![myslf showing a plant beside a Swift file on a muted purple macOS desktop](assets/preview.webp)
+
+Keep an eye on your camera while you work. Show or hide the preview from the menu bar.
+
+- Resize the window freely or choose an aspect ratio preset.
+- Switch cameras and mirror the feed.
+- Keep the preview above other windows with Always on Top.
+
+**macOS 14 or later · Apple Silicon**\
+Built with Swift, AppKit, and AVFoundation.
+
+[Mikael Kalesaran](https://github.com/biasedfilms)
